@@ -1,0 +1,9 @@
+{
+  "functions": {
+    "targets": [
+      "criteria_evaluation_service_function"
+    ],
+    "ignore": [],
+    "source": "functions"
+  }
+}

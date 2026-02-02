@@ -1,0 +1,5 @@
+# Zoho Catalyst SDK
+zcatalyst-sdk==1.0.3
+
+# No additional dependencies needed
+# All other modules (dataclasses, typing, json, etc.) are part of Python standard library
